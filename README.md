@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi there, I'm Afssana A! 👋
 
-<!--
-**AFSSANA/afssana** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 👩‍💻 Who am I?
+I'm a MCA graduate from Kerala, India, passionate about technology and building practical software solutions.
 
-Here are some ideas to get you started:
+### 🔭 What am I currently working on?
+Exploring UI/UX Design, Cloud technologies, and expanding my knowledge in modern web development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tools & Technologies I use
+- **Languages:** Python, PHP, JavaScript, Java
+- **Frameworks:** Flutter, React.js, FastAPI
+- **Cloud & DevOps:** AWS, Docker
+- **AI/ML:** YOLO, ML algorithms, Google Colab
+- **Database:** MySQL
+- **Design:** Figma
+- **Tools:** VS Code, GitHub, Power BI, Android Studio
+
+### 📫 How to reach me
+- 📧 afssanaanish@gmail.com
+- 💼 [LinkedIn](https://linkedin.com/in/afssana)
+- 📍 Kollam, Kerala, India
+
+---
+*"Always learning, always growing."* 🚀
